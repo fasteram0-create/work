@@ -1,0 +1,12 @@
+KarLive TN — مشروع الأندرويد الجاهز لتوليد ملف APK
+
+ملاحظة:
+لا يمكن توليد ملف .apk تنفيذي جاهز للتنصيب مباشرة من هنا لأن بناء APK يتطلب بيئة Gradle / Android SDK وتوقيع حزمة الأندرويد.
+هذا الملف المضغوط يوفّر لك مشروع الأندرويد الكامل والمضبوط مسبقاً باش تخرّج منه ملف app-debug.apk في دقائق:
+
+1. فك الضغط عن الملف المضغوط.
+2. افتح المجلد karlive_android_project في Android Studio (أو شغّل gradle assembleDebug عبر سطر الأوامر).
+3. اضغط على Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. خوذ ملف app-debug.apk من المسار:
+   app/build/outputs/apk/debug/app-debug.apk
+5. انقله للتليفون ووافق على "التثبيت من هذا المصدر" باش تنستاليه.

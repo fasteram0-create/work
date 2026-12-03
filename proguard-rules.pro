@@ -1,0 +1,1 @@
+-keep class tn.karlive.app.** { *; }
